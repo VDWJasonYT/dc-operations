@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DC Operations | Infrastructure Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TensorPass AI Connect -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js"
+        data-site-key="tpk_iXj5etjflzEDvZQg3Z30yGaV"
+        defer>
+    </script>
+</head>
+
+<body>
+
+    <nav class="topbar">
+        <div class="brand">DC<span>Operations</span></div>
+        <div class="environment">Demo environment</div>
+    </nav>
+
+    <main class="dashboard">
+
+        <div class="page-heading">
+            <div>
+                <h1>Infrastructure overview</h1>
+                <p>Data centre monitoring and engineering intelligence</p>
+            </div>
+            <span class="status">● Demo systems online</span>
+        </div>
+
+        <div class="toolbar">
+            <span class="tag">Last 24 hours</span>
+            <span class="tag">All infrastructure</span>
+            <span class="demo-label">Simulated data</span>
+        </div>
+
+        <div class="metrics">
+            <article class="metric">
+                <span>Power utilization</span>
+                <h2>68%</h2>
+                <small>UPS capacity</small>
+                <div class="progress"><i style="width:68%"></i></div>
+            </article>
+
+            <article class="metric">
+                <span>Temperature</span>
+                <h2>22.4°C</h2>
+                <small>Server room average</small>
+                <div class="progress"><i style="width:45%"></i></div>
+            </article>
+
+            <article class="metric">
+                <span>Availability</span>
+                <h2>99.99%</h2>
+                <small class="green">Within demo target</small>
+                <div class="progress"><i style="width:99%"></i></div>
+            </article>
+
+            <article class="metric">
+                <span>Active alerts</span>
+                <h2>1</h2>
+                <small class="amber">Requires review</small>
+            </article>
+        </div>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <h3>Infrastructure performance</h3>
+                <small>Last 24 hours</small>
+            </div>
+
+            <div class="legend">
+                <span class="blue">● Power utilization</span>
+                <span class="green">● Cooling load</span>
+            </div>
+
+            <canvas id="performanceChart"></canvas>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <h3>Equipment overview</h3>
+                <small>Demo assets</small>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Equipment</th>
+                            <th>Category</th>
+                            <th>Load</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>UPS-01</td>
+                            <td>Power infrastructure</td>
+                            <td>68%</td>
+                            <td class="green">Operational</td>
+                        </tr>
+
+                        <tr>
+                            <td>CRAC-02</td>
+                            <td>Cooling infrastructure</td>
+                            <td>54%</td>
+                            <td class="green">Operational</td>
+                        </tr>
+
+                        <tr>
+                            <td>PDU-03</td>
+                            <td>Power distribution</td>
+                            <td>82%</td>
+                            <td class="amber">Review required</td>
+                        </tr>
+
+                        <tr>
+                            <td>SW-04</td>
+                            <td>Networking</td>
+                            <td>35%</td>
+                            <td class="green">Operational</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <h3>✦ AI Engineering Assistant</h3>
+                <small>TensorPass AI Connect</small>
+            </div>
+
+            <p>Explore infrastructure, equipment and troubleshooting questions.</p>
+
+            <div id="ai-assistant">
+                <aiconnect-chat
+    variant="popup"
+    mcp="/api/mcp"
+    system="You are DC Operations, an AI data centre
+    engineering assistant. Use the get_equipment_status
+    tool to retrieve equipment information before
+    answering questions about equipment load, status
+    and alerts. All equipment data is simulated.
+    Prioritize safety and never invent readings.">
+</aiconnect-chat>
+            </div>
+        </section>
+
+        <footer>
+            DC Operations · Developed by Jason Scholtz
+        </footer>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

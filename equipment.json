@@ -1,0 +1,26 @@
+[
+    {
+        "id": "UPS-01",
+        "category": "Power infrastructure",
+        "load": 68,
+        "status": "Operational"
+    },
+    {
+        "id": "CRAC-02",
+        "category": "Cooling infrastructure",
+        "load": 54,
+        "status": "Operational"
+    },
+    {
+        "id": "PDU-03",
+        "category": "Power distribution",
+        "load": 82,
+        "status": "Review required"
+    },
+    {
+        "id": "SW-04",
+        "category": "Networking",
+        "load": 35,
+        "status": "Operational"
+    }
+]
